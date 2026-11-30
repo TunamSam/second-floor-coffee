@@ -6,17 +6,17 @@ export const menu: MenuItem[] = [
   {
     name: 'Cortado',
     note: 'A quiet balance. Rich espresso meets silky steamed milk, creating a smooth, full-bodied cup where neither takes the spotlight.',
-    photo: '/photos/cortado.png'
+    photo: '/photos/cortado.webp'
   },
   {
     name: 'Red Queen',
     note: 'A little sweetness, a little drama. Bright strawberry notes come together in a refreshing iced drink made for slower afternoons.',
-    photo: '/photos/red-queen.png'
+    photo: '/photos/red-queen.webp'
   },
   {
     name: 'Litchi',
     note: 'Light, floral, and effortlessly refreshing. Delicate lychee sweetness meets a hint of citrus, bringing a little brightness to every sip.',
-    photo: '/photos/litchi.png'
+    photo: '/photos/litchi.webp'
   }
 ]
 export const places: Place[] = [

@@ -7,7 +7,7 @@ export default function Home() {
     <>
       <section className="relative min-h-[100svh] overflow-hidden px-5 pb-10 pt-32 md:px-10">
         <Reveal as="h1" onLoad delay={0.9} lines={['Second', 'Floor', 'Coffee']} className="relative z-10 font-display text-[20vw] uppercase leading-[0.9] text-teal md:text-[15vw]" />
-        <Parallax src="/photos/hero.png" alt="Coffee being poured at Second Floor Coffee" label="photos/hero.jpg" className="absolute bottom-10 right-5 h-[38svh] w-[58vw] md:right-10 md:h-[62svh] md:w-[34vw]" tone="bg-wood" />
+        <Parallax src="/photos/hero.webp" alt="Coffee being poured at Second Floor Coffee" label="photos/hero.jpg" className="absolute bottom-10 right-5 h-[38svh] w-[58vw] md:right-10 md:h-[62svh] md:w-[34vw]" tone="bg-wood" />
       </section>
       <section className="grid gap-10 px-5 py-28 md:grid-cols-12 md:px-10">
         <Reveal as="h2" lines={['Single-origin coffee,', 'sweetened by fruit', 'and flowers.']} className="font-display text-5xl uppercase leading-none md:col-span-7 md:text-8xl" />
@@ -26,7 +26,7 @@ export default function Home() {
         <TLink to="/menu" className="inline-block bg-ink px-6 py-3 text-paper hover:bg-teal">See the menu</TLink>
       </section>
       <section className="relative h-[90svh] bg-navy">
-        <Parallax src="/photos/amarena.png" alt="Amarena Fabbri jar with cherries" label="photos/amarena.jpg" tone="bg-navy" shift={14} className="absolute inset-0" />
+        <Parallax src="/photos/amarena.webp" alt="Amarena Fabbri jar with cherries" label="photos/amarena.jpg" tone="bg-navy" shift={14} className="absolute inset-0" />
         <Reveal as="p" lines={['Italian heritage', 'Indonesian treasure']} className="absolute bottom-10 left-5 font-display text-5xl uppercase leading-none text-white md:left-10 md:text-8xl" />
       </section>
       <section className="px-5 py-28 md:px-10">
